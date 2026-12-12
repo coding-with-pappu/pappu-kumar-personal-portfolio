@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
 # 👨‍💻 Pappu Kumar | Personal Portfolio Website
 
 <p align="center">
