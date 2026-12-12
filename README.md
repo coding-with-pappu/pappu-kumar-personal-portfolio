@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # 👨‍💻 Pappu Kumar | Personal Portfolio Website
 
@@ -213,3 +214,7 @@ Thank you for visiting my GitHub repository and exploring my personal portfolio 
 <p align="center">
   © 2026 Pappu Kumar. All Rights Reserved.
 </p>
+=======
+# pappu-kumar-personal-portfolio
+Description: Personal Portfolio Website built using HTML and CSS by Pappu Kumar.
+>>>>>>> 14b3f32160772b6707039158513cb587b80dfa18
